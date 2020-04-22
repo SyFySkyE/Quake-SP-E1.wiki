@@ -51,3 +51,10 @@ Final tp opens up when boss and waves are defeated.
 
 I also already closed my notepads which held all my other ideas for setting, but it was a looong list. Included ideas such as, "Space Station", Water Land" and "Chicago". 
 I'm gonna be spending the rest of the day working on an initial 2D mockup for this map.
+
+## 4/22/20
+Castle Trials might make a bit more sense, though it's a bit on the nose. Ah I'll give it some more thought down the line. Anyway, I finished up the 2D map earlier this morning. I highly recommend right-clicking and opening the image in another tab for easier zooming in if you wanted to read some of the encounters in greater detail.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/2D%20Top%20Down/wArtboard%201.png)
+
+I opted for simpler geometry this time since I knew I wanted the map to be comprised of many more rooms instead. I think the onscreen messages will be a greater point in this map as I want the player to know where they are in the trials, and what they're working toward. 
