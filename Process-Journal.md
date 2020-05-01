@@ -58,3 +58,26 @@ Castle Trials might make a bit more sense, though it's a bit on the nose. Ah I'l
 ![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/2D%20Top%20Down/wArtboard%201.png)
 
 I opted for simpler geometry this time since I knew I wanted the map to be comprised of many more rooms instead. I think the onscreen messages will be a greater point in this map as I want the player to know where they are in the trials, and what they're working toward. 
+
+## 4/29/20
+
+The map is coming along well! I'm much more comfortable with Trenchbroom now. Though I did make a few changes already after starting to implement the top-down map since some ideas worked better in my head than ingame. Such changes include:
+- Starting the player off in a small room under the 2D's start point. I wanted the player to climb a hill and have the castle walls slowly come into view from a low angle. As I worked on this, I realized that the hill would have to be really steep and long, so I decided to start the player down a flight of stairs. That way, the shot of the walls is framed much better. 
+- A lot of the passage ways were altered to give the player a line of sight of the next challenge. In the timer puzzle room, before going down the stairs, the player gets a very small glimpse of the super shotgun and enemies. The jump puzzle room does this with the first and last jump challenges as well. These are sprinkled pretty much everywhere.
+- The boss room has a staircase going up instead of down, so the player is coming from a low angle to help with framing it as massive.
+- In the timer room, the last second before the player fails is actually three seconds to give them an edge if they're extremely close. I always think games shouldn't exactly be fair, it should favor the player.
+- In the last acid room where the wizards spawn, the location has been altered so the player sees them easier.
+- Acid puzzle room has different platform routes. Some are easier and slower while others are harder and faster.
+Hopefully should finish up the greybox tomorrow!
+
+## 4/30/20
+Greybox is almost done! I was able to get some friends to test out a small part of it. The teleporter puzzle was annoying to players so I made a change to it. Instead of walking backward toward the teleporter taking you to the previous room, it'll instead spit you back into that same room, so you won't lose any progress when you guess wrong. I hoping the texturing will make the puzzle more fun, but I'm not afraid to cut this room if players continue to dislike it. I'll be monitoring this closely! 
+
+## 5/1/20
+Yikes, finally finished the greybox. It took muuuch longer than expected. This map was definitely out of scope for me. Which is funny, I definitely had a feeling as I was creating the 2D top-down. I'm definitely worried about this map becoming unwieldy to work with and ending up being a large yet unpolished map. Depending on what feedback I get on my greybox, I may change the map drastically. 
+
+A link to the greybox is down below.
+
+[![Castle Siege Greybox Walkthrough](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/UpperCenter.PNG)](https://youtu.be/exkmg2KyFS0 "Castle Siege Greybox Walkthrough")
+
+Also, you catch me working on this over on my Twitch: https://www.twitch.tv/syfyskye
