@@ -102,3 +102,53 @@ I tried to place the enemies in ways that encouraged the player to keep moving. 
 
 I think I also found a sweet spot for the amount of ammo and health I give the player. I edged on the side of having too much ammo rather than not enough, though. I don't think this is the type of game where you want to run out of room easily.
 What was admittedly a bit tedious was making sure that the player had the right weapons and amounts of health and ammo no matter which order they took on the puzzles, which meant quite a lot of playthroughs, but honestly, it wasn't so bad. Tomorrow I think I'll post another update video showing off these encounters. I think I might be a better mood this time around, haha.
+
+## 5/7/20
+Firstly let's start off with an entities walkthrough link.
+
+// link
+
+I also managed to get some playtesting today thanks to some close friends. Many thanks for Holly, Ian and Luke for letting me watch them as they play it so I was able to write down some observations.
+
+### Playtest #1
+- Died at timed puzzle
+- On second playthrough, finished time puzzle with a second left (should we extend this?)
+- Enemies in boss room didn't aggro toward player
+- Says two shamblers probably too much
+- More health and armor in boss room
+- Timer before red gate open should be shorter
+- Wizards of final wave spawn before boss do not grow aggro, make target
+- Shamblers/player getting stuck on stairs.
+
+They said they really enjoyed the level but felt the boss room was much too chaotic.
+
+### Playtest #2
+- Said grunts on top of castle walls too hard to shoot (push wall forward more)
+- Didn't realize there was a gate covering the teleporter in timer room
+- Became confused after completed timer room but gate was still up (let's get rid of that timer)
+- Skips acid jumps, damage boosts
+- Not super clear when boss room opens
+- Died in boss room
+- Seems to struggle with pillars in boss room
+- Seems to struggle with boss room stairs
+- Would like to see enemies that spawn out of nowhere in hub area to have visible spawns. Kept spawning on top of the player.
+- Final timer room should have enemies and cover rearranged to encourage fast movement.
+- Failed timer puzzle (should extend it)
+
+### Playtest #3
+- Enemies on the castle walls felt too far away, was a chore to kill 
+- In teleporter room, maybe add grunts to make it easier to tell what room is new/old
+- Acid puzzle is a bit boring, enemies should be spread out a bit
+- After triggering baddies in acid room, player jumped back to start, enemies spawning in failed to target
+- Liked the ending boss, disliked the staircase
+
+Some good stuff! I'll definitely be
+- Changing the last room structure in terms of pillars and stairs (spread them out, make the stairs easier for both enemies and the player to climb)
+    - See of this makes the ending boss a bit easier. If not, I'll modify how many enemies spawn.
+    - Also add more armor and health in there. 
+- Push the grunts on the castle walls forward so easier to shoot.
+- Spread out enemies in acid room.
+- Take out timer before time puzzle gate unlocks
+- Extend time puzzle
+
+Among some many other small changes.
