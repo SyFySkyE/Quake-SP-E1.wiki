@@ -161,13 +161,9 @@ I did also change the boss room a bit. I had a mix of people liking the boss and
 ### 5/15/20
 Just finished up lighting the place. Here's some shots I took! Remember the snip tool makes the screenshots darker for some reason. I usually adjust them in Photoshop but the contrast kept getting messed up so I left them in their original clip'd form. 
 
-![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Intro.PNG?raw=true)
-
-The first shot. The light leading from the stairwell pulses steadily. I was amazed when I first noticed the bounce lighting.
-
 ![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Intro2.PNG?raw=true)
 
-Going up the first stairwell, you see this light coming from the outside. Again, just blown away when I first noticed this.
+Going up the first stairwell, you see this light coming from the outside. Just blown away when I first noticed the effects of having bounce lighting.
 
 ![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Castle0.PNG?raw=true)
 
