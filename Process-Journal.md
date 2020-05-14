@@ -106,7 +106,7 @@ What was admittedly a bit tedious was making sure that the player had the right 
 ## 5/7/20
 Firstly let's start off with an entities walkthrough link.
 
-// link
+[![Castle Siege Entities Walkthrough](https://github.com/SyFySkyE/Quake-Multiplayer-Level/blob/master/Art/FINAL/UpperCenter.PNG)](https://youtu.be/Zj9fM0H0Al0 "Castle Siege Entities Walkthrough")
 
 I also managed to get some playtesting today thanks to some close friends. Many thanks for Holly, Ian and Luke for letting me watch them as they play it so I was able to write down some observations.
 
@@ -152,3 +152,131 @@ Some good stuff! I'll definitely be
 - Extend time puzzle
 
 Among some many other small changes.
+
+### 5/14/20
+Began texturing today! When I was making the key rooms, I decided to color code them to match the key/item they have. I also decided to add a text trigger when presented with a new trial, hoping to give a bit more context and remind the player of why they're participating in these challenges. 
+
+I did also change the boss room a bit. I had a mix of people liking the boss and people finding the boss too hard, so I made it a teensy bit bigger and adding more pillars. On one of my projects I worked on [last winter](https://github.com/SyFySkyE/Project-Neon-Unity) I found out that the size of the map contributes to difficulty. I realized this as I watched players test out that game, a more open map makes everything easier as there's more space to maneuver. I used what I learned and made the boss room a bit bigger and added some more cover. I can now beat it pretty easily which I found is a decent sweet spot for player difficulty (of course it'll be easier for the person who developed it. Unless it's a [match three game](https://github.com/SyFySkyE/gp2portfoliogame-SyFySkyE) cause I suck at those.)
+
+### 5/15/20
+Just finished up lighting the place. Here's some shots I took! Remember the snip tool makes the screenshots darker for some reason. I usually adjust them in Photoshop but the contrast kept getting messed up so I left them in their original clip'd form. 
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Intro.PNG?raw=true)
+
+The first shot. The light leading from the stairwell pulses steadily. I was amazed when I first noticed the bounce lighting.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Intro2.PNG?raw=true)
+
+Going up the first stairwell, you see this light coming from the outside. Again, just blown away when I first noticed this.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Castle0.PNG?raw=true)
+
+The first castle shot.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Castle1.PNG?raw=true)
+
+Castle door. Had to manipulate it a bit so the texture looked nice on it. Shout out to past Chris for picking an idea that would fit easily with Quake's aesthetics.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Intro3.PNG?raw=true)
+
+Just within the castles door. 
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Hub0.PNG?raw=true)
+
+The main hub and the tower.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Hub1.PNG?raw=true)
+
+Another shot of the tower with its sweet, sweet shadows. Along with demons waiting in perch for when the player crosses a trigger.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Hub2.PNG?raw=true)
+
+A shot of the main hub leading to the boss area. Notice the little alcoves I put in the tower. Enemies spawning on the ground now spawn in one of four alcoves like that I made around the tower so 1: Enemy spawns are a little more spread out and 2: Enemies aren't spawning on top of players' heads.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/AcidPuzzleEnter.PNG?raw=true)
+
+Intro to Acid room.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Acid0.PNG?raw=true)
+
+Beginning of Acid Room. Once again, the bounce lighting making that compile time worth it.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Acid1.PNG?raw=true)
+
+The second to last Acid room. Noticed I added some enemies on the moving platforms to make the room more exciting, in addition to adding two enemies in the room before this so the difficulty spike doesn't jump as shortly as it did before, thanks to Ian for this! This caused some headaches but I thought it'd be so cute to have these grunts on the moving platforms.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Acid2.PNG?raw=true)
+
+Last Acid room. Note the romantic lighting.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Acid3.PNG?raw=true)
+
+And once you get the super nail gun, the lighting gets even more romantic, and the platforms behind you vanish! This had an unexpected but cool effect, enemy and player projectiles briefly has a light source when they fire, and those bounce as well!
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/RedEntrance.PNG?raw=true)
+
+The entrance to red timer room. I love the light bounce here.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Red1.PNG?raw=true)
+
+Red Timer room starts off much darker than the other trials. Perhaps an omen?
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Red2.PNG?raw=true)
+
+Right before activating the timer. I made sure to add a text trigger to remind the player of the trials they're taking.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Red3.PNG?raw=true)
+
+The first red trial room. The player comes through the left hallway, so the two enemies wait to ambush them while the other plays as "bait".
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Red4.PNG?raw=true)
+
+The last room for the timer trial. The light from behind the player is standing strobes and has this really nice effect and it slight "fills" the room when it lights up.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/BluePuzzle.PNG?raw=true)
+
+A blue room for the blue key!
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/TelePuzzle0.PNG?raw=true)
+
+The entrance to the teleporter puzzle. Notice the glow on the launcher. 
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/TelePuzzle1.PNG?raw=true)
+
+The last teleporter room. Notice how dark it is. Also, to let players know they're in a new room, I purposely put a monster right where the player spawns in, so they get the meaty audiovisual feedback of a telefrag, which only happens when you get to a new room. Each new room does with with different enemies, so you can tell which room you're in by what parts are lying about. 
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/RedPuzzle0.PNG?raw=true)
+
+Red key room!
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/TelePuzzle2.PNG?raw=true)
+
+Yellow key room!
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/TopTower.PNG?raw=true)
+
+Aaand the new tower top!
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/BossRoom0.PNG?raw=true)
+
+Just within the boss gates. I originally wanted to have a bright light start glowing within here once all the puzzles were created, get a nice bounce from the gates onto the main hub, calling the players name. So I tried setting a trigger for the light, but it doing that will only turn a light off instead of starting off then turning on. I /was/ wondering how they did it in those Quake/Doom rooms where the lights would turn off after getting an item. So I went with a low-level candle strobing light instead. It contrasts from the bright room from the hub, makes it a bit more mysterious and it fits the atmosphere more anyway. I used the knowledge I gained from turning lights off into the last light effect in the last Acid room as detailed above. 
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/BossRoom.PNG?raw=true)
+
+The little hub area for the enemy boss. Note the bright light being shown on the mural in the back. I used this to drag the players toward the boss room.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/BossOne.PNG?raw=true)
+
+One of the last rooms before Boss. The light here strobes really fast, but has a fill light.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/Boss5.PNG?raw=true)
+
+The last thing you see before going to the bright final boss room. I also decided to add a text trigger here to remind players about quick saving and loading. I thought hard about this as it definitely breaks the immersion a bit, but players kept talking about lack of checkpoints when fighting the last boss. I thought about adding a passage way at the beginning of the level that teleports you to a hallway of items before teleporting you to Boss Room, with a text trigger stating, "This is a shortcut to the boss room, don't take it unless you were there already!" or something in that degree. I decided against that since I didn't wanna break the immersion at the very beginning of the level since the whole start works for bringing in that immersion with the flickering lights, the outside light bouncing in, and the intro text trigger to set the mood, I didn't wanna ruin that right away, but I felt the need to help the players out in some way, especially when they're asking for a way to continue playing your level, you gotta oblige in some way.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/FinalBoss.PNG?raw=true)
+
+The start of the final boss. Notice I made the stairs juust enough for the players and enemies to use easily, along with major adjustment of the pillars for some structural design and cover.
+
+![](https://github.com/SyFySkyE/Quake-SP-E1/blob/master/Art/Shots/BossShot.PNG?raw=true)
+
+What you see after defeating the boss and taking your rightful place on the throne.
